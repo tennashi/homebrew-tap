@@ -1,6 +1,6 @@
 cask "cox" do
-  version "0.1.1"
-  sha256 "12a5e919137b0ff51cd325cf18c78effe0a795fb4a20be566917afc84d54d925"
+  version "0.1.2"
+  sha256 "e6d69d6627b02d45912724192800d468a88efadfbea46d2634d72955947aac04"
 
   url "https://github.com/tennashi/cox/releases/download/v#{version}/Cox-#{version}-arm64.zip"
   name "Cox"
